@@ -1,0 +1,20 @@
+{
+  "name": "petal-tasks-backend",
+  "version": "1.0.0",
+  "description": "Petal Tasks - a soft, feminine Todo List API built with Express",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "uuid": "^9.0.1",
+    "yup": "^1.4.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
